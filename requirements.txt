@@ -1,0 +1,20 @@
+pandas
+seaborn
+scikit-learn
+scikit-learn-extra
+setuptools # includes distutils (removed in py3.13), needed by scikit-learn-extra
+
+imblearn
+tqdm
+
+# for vis
+networkx
+pyarrow # dataset im/export
+xgboost
+
+# openpyxl # excel files.. xd
+
+pandarallel
+
+openai
+umap-learn[plot]
